@@ -2,7 +2,9 @@
 
 A transparent desktop overlay app featuring a cartoon developer hanging from the right edge of your screen. Steve generates agile/scrum-themed humor, answers questions via LLM, and lives in your system tray.
 
-![Steve](app/steve.png)
+<p align="right">
+  <img src="app/steve.png" />
+</p>
 
 ---
 
